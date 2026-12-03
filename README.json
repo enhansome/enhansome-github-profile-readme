@@ -105,7 +105,7 @@
                 "id": 278366156,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T04:23:50Z",
+                "last_commit": "2026-12-02T21:20:39Z",
                 "open_issues": 5,
                 "owner": "simonw",
                 "repo": "simonw",
@@ -152,7 +152,7 @@
                 "id": 278299746,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-12-01T08:33:39Z",
+                "last_commit": "2026-12-03T08:34:14Z",
                 "open_issues": 1,
                 "owner": "itgoyo",
                 "repo": "itgoyo",
@@ -178,7 +178,7 @@
                 "id": 281622676,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T10:34:50Z",
+                "last_commit": "2026-12-02T15:52:53Z",
                 "open_issues": 0,
                 "owner": "ouuan",
                 "repo": "ouuan",
@@ -210,7 +210,7 @@
                 "open_issues": 0,
                 "owner": "gautamkrishnar",
                 "repo": "gautamkrishnar",
-                "stars": 265,
+                "stars": 264,
                 "topics": [
                   "github-readme",
                   "profile-readme"
@@ -230,11 +230,11 @@
                 "id": 280620097,
                 "language": "HTML",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T00:16:32Z",
+                "last_commit": "2026-12-03T06:12:08Z",
                 "open_issues": 0,
                 "owner": "tw93",
                 "repo": "tw93",
-                "stars": 254,
+                "stars": 255,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -317,7 +317,7 @@
                 "open_issues": 4,
                 "owner": "Spiderpig86",
                 "repo": "Spiderpig86",
-                "stars": 181,
+                "stars": 180,
                 "topics": [
                   "amazon",
                   "aws",
@@ -392,7 +392,7 @@
                 "id": 280353823,
                 "language": "JavaScript",
                 "license": null,
-                "last_commit": "2026-12-01T13:59:08Z",
+                "last_commit": "2026-12-02T14:49:51Z",
                 "open_issues": 0,
                 "owner": "liununu",
                 "repo": "liununu",
@@ -446,7 +446,7 @@
                 "open_issues": 0,
                 "owner": "aralroca",
                 "repo": "aralroca",
-                "stars": 111,
+                "stars": 110,
                 "topics": [
                   "bot",
                   "profile-readme",
@@ -471,7 +471,7 @@
                 "open_issues": 0,
                 "owner": "vidyabhandary",
                 "repo": "vidyabhandary",
-                "stars": 108,
+                "stars": 109,
                 "topics": [
                   "about-me",
                   "github-actions",
@@ -497,7 +497,7 @@
                 "open_issues": 0,
                 "owner": "roaldnefs",
                 "repo": "roaldnefs",
-                "stars": 106,
+                "stars": 105,
                 "topics": [
                   "github",
                   "github-action",
@@ -551,31 +551,6 @@
             },
             {
               "node_type": "item",
-              "title": "Leo",
-              "description": "mopig/mopig",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Please Star AND Fork it.",
-                "homepage": "https://github.com/mopig",
-                "id": 272610156,
-                "language": "JavaScript",
-                "license": null,
-                "last_commit": "2026-03-27T04:42:05Z",
-                "open_issues": 3,
-                "owner": "mopig",
-                "repo": "mopig",
-                "stars": 82,
-                "topics": [
-                  "auto",
-                  "dynamic",
-                  "profile"
-                ]
-              },
-              "first_seen": "2026-08-28T20:14:47.047Z"
-            },
-            {
-              "node_type": "item",
               "title": "Athul Cyriac Ajay",
               "description": "athul/athul",
               "children": [],
@@ -592,6 +567,31 @@
                 "repo": "athul",
                 "stars": 81,
                 "topics": []
+              },
+              "first_seen": "2026-08-28T20:14:47.047Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Leo",
+              "description": "mopig/mopig",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Please Star AND Fork it.",
+                "homepage": "https://github.com/mopig",
+                "id": 272610156,
+                "language": "JavaScript",
+                "license": null,
+                "last_commit": "2026-03-27T04:42:05Z",
+                "open_issues": 3,
+                "owner": "mopig",
+                "repo": "mopig",
+                "stars": 81,
+                "topics": [
+                  "auto",
+                  "dynamic",
+                  "profile"
+                ]
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
             },
@@ -722,7 +722,7 @@
                 "open_issues": 0,
                 "owner": "jatin2003",
                 "repo": "jatin2003",
-                "stars": 34,
+                "stars": 33,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -746,8 +746,8 @@
                 "id": 272328835,
                 "language": null,
                 "license": null,
-                "last_commit": "2026-12-02T01:21:28Z",
-                "open_issues": 8,
+                "last_commit": "2026-12-03T09:17:13Z",
+                "open_issues": 11,
                 "owner": "timburgan",
                 "repo": "timburgan",
                 "stars": 1197,
@@ -788,7 +788,7 @@
                 "id": 322606147,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-01T19:19:47Z",
+                "last_commit": "2026-12-03T09:20:30Z",
                 "open_issues": 0,
                 "owner": "marcizhu",
                 "repo": "marcizhu",
@@ -848,7 +848,7 @@
                 "open_issues": 2,
                 "owner": "DoubleGremlin181",
                 "repo": "DoubleGremlin181",
-                "stars": 166,
+                "stars": 165,
                 "topics": [
                   "github-actions",
                   "readme",
@@ -873,7 +873,7 @@
                 "open_issues": 0,
                 "owner": "HFO4",
                 "repo": "HFO4",
-                "stars": 103,
+                "stars": 102,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -894,7 +894,7 @@
                 "open_issues": 1,
                 "owner": "kylepls",
                 "repo": "kylepls",
-                "stars": 90,
+                "stars": 89,
                 "topics": [
                   "read",
                   "tic-tac-toe"
@@ -914,7 +914,7 @@
                 "id": 279180707,
                 "language": "JavaScript",
                 "license": null,
-                "last_commit": "2026-11-30T21:27:54Z",
+                "last_commit": "2026-12-02T10:43:04Z",
                 "open_issues": 1,
                 "owner": "benjaminsampica",
                 "repo": "benjaminsampica",
@@ -942,7 +942,7 @@
                 "id": 279555795,
                 "language": null,
                 "license": null,
-                "last_commit": "2026-12-01T17:06:53Z",
+                "last_commit": "2026-12-02T22:36:53Z",
                 "open_issues": 4,
                 "owner": "anmol098",
                 "repo": "anmol098",
@@ -1033,7 +1033,7 @@
                 "id": 292250701,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-17T01:38:58Z",
+                "last_commit": "2026-12-03T06:24:05Z",
                 "open_issues": 2,
                 "owner": "rednafi",
                 "repo": "rednafi",
@@ -1130,7 +1130,7 @@
                 "id": 287854773,
                 "language": "Python",
                 "license": "Unlicense",
-                "last_commit": "2026-12-01T01:50:52Z",
+                "last_commit": "2026-12-03T04:40:52Z",
                 "open_issues": 10,
                 "owner": "novatorem",
                 "repo": "novatorem",
@@ -1243,7 +1243,7 @@
                 "open_issues": 7,
                 "owner": "andyruwruw",
                 "repo": "andyruwruw",
-                "stars": 293,
+                "stars": 292,
                 "topics": [
                   "chesscom",
                   "profile-readme",
@@ -1270,7 +1270,7 @@
                 "open_issues": 7,
                 "owner": "andyruwruw",
                 "repo": "andyruwruw",
-                "stars": 293,
+                "stars": 292,
                 "topics": [
                   "chesscom",
                   "profile-readme",
@@ -1369,7 +1369,7 @@
                 "open_issues": 2,
                 "owner": "MacroPower",
                 "repo": "MacroPower",
-                "stars": 226,
+                "stars": 225,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -1390,7 +1390,7 @@
                 "open_issues": 0,
                 "owner": "jvillegasd",
                 "repo": "Jvillegasd",
-                "stars": 145,
+                "stars": 144,
                 "topics": [
                   "docker",
                   "express-js",
@@ -1448,7 +1448,7 @@
                 "open_issues": 0,
                 "owner": "rusty-sj",
                 "repo": "rusty-sj",
-                "stars": 73,
+                "stars": 72,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -1465,11 +1465,11 @@
                 "id": 573801389,
                 "language": "MDX",
                 "license": null,
-                "last_commit": "2026-11-30T05:53:07Z",
+                "last_commit": "2026-12-03T10:09:49Z",
                 "open_issues": 1,
                 "owner": "DaniAkash",
                 "repo": "DaniAkash",
-                "stars": 62,
+                "stars": 61,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -1490,7 +1490,7 @@
                 "open_issues": 0,
                 "owner": "HwangTaehyun",
                 "repo": "HwangTaehyun",
-                "stars": 60,
+                "stars": 59,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -1669,11 +1669,11 @@
                 "id": 278372664,
                 "language": null,
                 "license": null,
-                "last_commit": "2026-12-01T18:36:52Z",
+                "last_commit": "2026-12-02T15:25:34Z",
                 "open_issues": 1,
                 "owner": "khalby786",
                 "repo": "khalby786",
-                "stars": 203,
+                "stars": 202,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -1690,7 +1690,7 @@
                 "id": 277297834,
                 "language": "JavaScript",
                 "license": null,
-                "last_commit": "2026-12-01T16:26:41Z",
+                "last_commit": "2026-12-02T21:52:27Z",
                 "open_issues": 0,
                 "owner": "ApoorvTyagi",
                 "repo": "ApoorvTyagi",
@@ -1741,7 +1741,7 @@
                 "open_issues": 0,
                 "owner": "rafnixg",
                 "repo": "rafnixg",
-                "stars": 142,
+                "stars": 141,
                 "topics": [
                   "python",
                   "readme",
@@ -1788,7 +1788,7 @@
                 "id": 284056602,
                 "language": "Markdown",
                 "license": null,
-                "last_commit": "2026-12-01T14:43:35Z",
+                "last_commit": "2026-12-02T20:27:57Z",
                 "open_issues": 0,
                 "owner": "cxyfreedom",
                 "repo": "cxyfreedom",
@@ -1834,7 +1834,7 @@
                 "open_issues": 0,
                 "owner": "hedyhli",
                 "repo": "hedyhli",
-                "stars": 113,
+                "stars": 112,
                 "topics": [
                   "profile",
                   "profile-readme"
@@ -1858,7 +1858,7 @@
                 "open_issues": 3,
                 "owner": "AbhishekMaira10",
                 "repo": "AbhishekMaira10",
-                "stars": 112,
+                "stars": 111,
                 "topics": [
                   "github-io",
                   "hacktoberfest",
@@ -1886,7 +1886,7 @@
                 "open_issues": 1,
                 "owner": "Xunzhuo",
                 "repo": "Xunzhuo",
-                "stars": 81,
+                "stars": 80,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -1945,7 +1945,7 @@
                 "id": 418752305,
                 "language": null,
                 "license": null,
-                "last_commit": "2026-12-01T15:06:57Z",
+                "last_commit": "2026-12-02T20:50:08Z",
                 "open_issues": 0,
                 "owner": "holic-x",
                 "repo": "holic-x",
@@ -2029,33 +2029,6 @@
           "children": [
             {
               "node_type": "item",
-              "title": "Nguyễn Hoàng Dương",
-              "description": "cszach/cszach",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "My GitHub Profile README :sunglasses:",
-                "homepage": null,
-                "id": 280681978,
-                "language": null,
-                "license": null,
-                "last_commit": "2026-03-07T15:45:57Z",
-                "open_issues": 0,
-                "owner": "cszach",
-                "repo": "cszach",
-                "stars": 148,
-                "topics": [
-                  "about-me",
-                  "github-profile-readme",
-                  "profile-readme",
-                  "profile-readme-md",
-                  "self-introduction"
-                ]
-              },
-              "first_seen": "2026-08-28T20:14:47.047Z"
-            },
-            {
-              "node_type": "item",
               "title": "Keshav Singh",
               "description": "keshavsingh3197/keshavsingh3197",
               "children": [],
@@ -2085,6 +2058,33 @@
             },
             {
               "node_type": "item",
+              "title": "Nguyễn Hoàng Dương",
+              "description": "cszach/cszach",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "My GitHub Profile README :sunglasses:",
+                "homepage": null,
+                "id": 280681978,
+                "language": null,
+                "license": null,
+                "last_commit": "2026-03-07T15:45:57Z",
+                "open_issues": 0,
+                "owner": "cszach",
+                "repo": "cszach",
+                "stars": 147,
+                "topics": [
+                  "about-me",
+                  "github-profile-readme",
+                  "profile-readme",
+                  "profile-readme-md",
+                  "self-introduction"
+                ]
+              },
+              "first_seen": "2026-08-28T20:14:47.047Z"
+            },
+            {
+              "node_type": "item",
               "title": "Garima Singh",
               "description": "garimasingh128/garimasingh128",
               "children": [],
@@ -2099,7 +2099,7 @@
                 "open_issues": 1,
                 "owner": "garimasingh128",
                 "repo": "garimasingh128",
-                "stars": 91,
+                "stars": 90,
                 "topics": [
                   "about-me",
                   "garimasingh128",
@@ -2146,7 +2146,7 @@
                 "open_issues": 2,
                 "owner": "sakshamtaneja21",
                 "repo": "sakshamtaneja21",
-                "stars": 73,
+                "stars": 72,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -2167,7 +2167,7 @@
                 "open_issues": 0,
                 "owner": "lizheming",
                 "repo": "lizheming",
-                "stars": 67,
+                "stars": 66,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -2243,7 +2243,7 @@
                 "open_issues": 0,
                 "owner": "Nanra",
                 "repo": "Nanra",
-                "stars": 39,
+                "stars": 38,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -2343,7 +2343,7 @@
                 "open_issues": 1,
                 "owner": "halfrost",
                 "repo": "halfrost",
-                "stars": 216,
+                "stars": 215,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -2385,7 +2385,7 @@
                 "open_issues": 2,
                 "owner": "Rishit-dagli",
                 "repo": "Rishit-dagli",
-                "stars": 164,
+                "stars": 163,
                 "topics": [
                   "badges",
                   "contribution-graph",
@@ -2410,7 +2410,7 @@
                 "open_issues": 0,
                 "owner": "jvillegasd",
                 "repo": "Jvillegasd",
-                "stars": 145,
+                "stars": 144,
                 "topics": [
                   "docker",
                   "express-js",
@@ -2489,7 +2489,7 @@
                 "open_issues": 0,
                 "owner": "harshkumarkhatri",
                 "repo": "harshkumarkhatri",
-                "stars": 92,
+                "stars": 91,
                 "topics": [
                   "portfolio",
                   "readme",
@@ -2515,7 +2515,7 @@
                 "open_issues": 0,
                 "owner": "Defcon27",
                 "repo": "Defcon27",
-                "stars": 92,
+                "stars": 91,
                 "topics": [
                   "badges-markdown",
                   "github",
@@ -2552,27 +2552,6 @@
             },
             {
               "node_type": "item",
-              "title": "vaaski",
-              "description": "vaaski/vaaski",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Overengineered, animated SVG for my GitHub profile.",
-                "homepage": "https://vaaski.dev",
-                "id": 284255802,
-                "language": null,
-                "license": null,
-                "last_commit": "2024-09-10T16:05:59Z",
-                "open_issues": 0,
-                "owner": "vaaski",
-                "repo": "vaaski",
-                "stars": 84,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T20:14:47.047Z"
-            },
-            {
-              "node_type": "item",
               "title": "Vinit Shahdeo",
               "description": "vinitshahdeo/vinitshahdeo",
               "children": [],
@@ -2600,6 +2579,27 @@
                   "software-engineer",
                   "vit-university"
                 ]
+              },
+              "first_seen": "2026-08-28T20:14:47.047Z"
+            },
+            {
+              "node_type": "item",
+              "title": "vaaski",
+              "description": "vaaski/vaaski",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Overengineered, animated SVG for my GitHub profile.",
+                "homepage": "https://vaaski.dev",
+                "id": 284255802,
+                "language": null,
+                "license": null,
+                "last_commit": "2024-09-10T16:05:59Z",
+                "open_issues": 0,
+                "owner": "vaaski",
+                "repo": "vaaski",
+                "stars": 83,
+                "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
             },
@@ -2661,7 +2661,7 @@
                 "open_issues": 0,
                 "owner": "lucasvazq",
                 "repo": "lucasvazq",
-                "stars": 70,
+                "stars": 69,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -2689,33 +2689,6 @@
             },
             {
               "node_type": "item",
-              "title": "Srihari Kapu",
-              "description": "sriharikapu/sriharikapu",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Awesome Github Profile",
-                "homepage": null,
-                "id": 282254859,
-                "language": null,
-                "license": "Unlicense",
-                "last_commit": "2020-12-08T16:21:19Z",
-                "open_issues": 6,
-                "owner": "sriharikapu",
-                "repo": "sriharikapu",
-                "stars": 59,
-                "topics": [
-                  "github-profile",
-                  "github-profile-card",
-                  "github-readme",
-                  "github-readme-medium",
-                  "profile-readme"
-                ]
-              },
-              "first_seen": "2026-08-28T20:14:47.047Z"
-            },
-            {
-              "node_type": "item",
               "title": "小弟调调™",
               "description": "jaywcjlove/jaywcjlove",
               "children": [],
@@ -2737,6 +2710,33 @@
             },
             {
               "node_type": "item",
+              "title": "Srihari Kapu",
+              "description": "sriharikapu/sriharikapu",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Awesome Github Profile",
+                "homepage": null,
+                "id": 282254859,
+                "language": null,
+                "license": "Unlicense",
+                "last_commit": "2020-12-08T16:21:19Z",
+                "open_issues": 6,
+                "owner": "sriharikapu",
+                "repo": "sriharikapu",
+                "stars": 58,
+                "topics": [
+                  "github-profile",
+                  "github-profile-card",
+                  "github-readme",
+                  "github-readme-medium",
+                  "profile-readme"
+                ]
+              },
+              "first_seen": "2026-08-28T20:14:47.047Z"
+            },
+            {
+              "node_type": "item",
               "title": "Yash Sahijwani",
               "description": "Terabyte17/Terabyte17",
               "children": [],
@@ -2751,7 +2751,7 @@
                 "open_issues": 1,
                 "owner": "Terabyte17",
                 "repo": "Terabyte17",
-                "stars": 57,
+                "stars": 56,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -2772,7 +2772,7 @@
                 "open_issues": 0,
                 "owner": "arturssmirnovs",
                 "repo": "arturssmirnovs",
-                "stars": 53,
+                "stars": 52,
                 "topics": [
                   "readme"
                 ]
@@ -2874,7 +2874,7 @@
                 "open_issues": 0,
                 "owner": "mmphego",
                 "repo": "mmphego",
-                "stars": 334,
+                "stars": 333,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -2912,7 +2912,7 @@
                 "id": 278464483,
                 "language": "Makefile",
                 "license": "MIT",
-                "last_commit": "2026-12-01T17:14:31Z",
+                "last_commit": "2026-12-02T22:37:02Z",
                 "open_issues": 0,
                 "owner": "matyo91",
                 "repo": "matyo91",
@@ -2970,7 +2970,7 @@
                 "open_issues": 0,
                 "owner": "SuperSupeng",
                 "repo": "SuperSupeng",
-                "stars": 62,
+                "stars": 61,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -2991,7 +2991,7 @@
                 "open_issues": 0,
                 "owner": "MasonSlover",
                 "repo": "MasonSlover",
-                "stars": 56,
+                "stars": 55,
                 "topics": [
                   "animation",
                   "feature",
@@ -3135,7 +3135,7 @@
                 "open_issues": 6,
                 "owner": "Ridermansb",
                 "repo": "ridermansb",
-                "stars": 255,
+                "stars": 254,
                 "topics": [
                   "node",
                   "npm",
@@ -3208,7 +3208,7 @@
                 "id": 279389580,
                 "language": null,
                 "license": null,
-                "last_commit": "2026-12-01T18:18:32Z",
+                "last_commit": "2026-12-02T18:19:27Z",
                 "open_issues": 3,
                 "owner": "MrStanDu33",
                 "repo": "MrStanDu33",
@@ -3229,7 +3229,7 @@
                 "id": 279689373,
                 "language": null,
                 "license": null,
-                "last_commit": "2026-12-01T11:11:43Z",
+                "last_commit": "2026-12-02T11:11:51Z",
                 "open_issues": 0,
                 "owner": "orhun",
                 "repo": "orhun",
@@ -3254,7 +3254,7 @@
                 "open_issues": 0,
                 "owner": "Aveek-Saha",
                 "repo": "aveek-saha",
-                "stars": 89,
+                "stars": 88,
                 "topics": [
                   "github",
                   "github-readme-profile",
@@ -3280,7 +3280,7 @@
                 "open_issues": 0,
                 "owner": "tallguyjenks",
                 "repo": "tallguyjenks",
-                "stars": 87,
+                "stars": 86,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -3301,7 +3301,7 @@
                 "open_issues": 0,
                 "owner": "zirnc",
                 "repo": "Zirnc",
-                "stars": 76,
+                "stars": 75,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -3364,7 +3364,7 @@
                 "open_issues": 0,
                 "owner": "moertel",
                 "repo": "moertel",
-                "stars": 50,
+                "stars": 49,
                 "topics": [
                   "profile-readme"
                 ]
@@ -3387,28 +3387,7 @@
                 "open_issues": 1,
                 "owner": "alexmartinfr",
                 "repo": "AlexMartinFR",
-                "stars": 47,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T20:14:47.047Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Abdul Khaliq",
-              "description": "kha7iq/kha7iq",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Github Profile",
-                "homepage": "https://github.com/kha7iq",
-                "id": 346964409,
-                "language": null,
-                "license": null,
-                "last_commit": "2024-07-10T15:36:12Z",
-                "open_issues": 0,
-                "owner": "kha7iq",
-                "repo": "kha7iq",
-                "stars": 47,
+                "stars": 46,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -3436,6 +3415,27 @@
                   "github-profile-readme",
                   "profile-readme"
                 ]
+              },
+              "first_seen": "2026-08-28T20:14:47.047Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Abdul Khaliq",
+              "description": "kha7iq/kha7iq",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Github Profile",
+                "homepage": "https://github.com/kha7iq",
+                "id": 346964409,
+                "language": null,
+                "license": null,
+                "last_commit": "2024-07-10T15:36:12Z",
+                "open_issues": 0,
+                "owner": "kha7iq",
+                "repo": "kha7iq",
+                "stars": 46,
+                "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
             },
@@ -3476,7 +3476,7 @@
                 "open_issues": 0,
                 "owner": "DennisHartrampf",
                 "repo": "DennisHartrampf",
-                "stars": 42,
+                "stars": 41,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -3504,7 +3504,7 @@
                 "open_issues": 0,
                 "owner": "sindresorhus",
                 "repo": "sindresorhus",
-                "stars": 507,
+                "stars": 510,
                 "topics": [
                   "dinosaur",
                   "unicorn"
@@ -3545,7 +3545,7 @@
                 "id": 276002494,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-12-01T14:58:36Z",
+                "last_commit": "2026-12-02T20:41:47Z",
                 "open_issues": 3,
                 "owner": "xrkffgg",
                 "repo": "xrkffgg",
@@ -3596,7 +3596,7 @@
                 "open_issues": 0,
                 "owner": "ari-hacks",
                 "repo": "ari-hacks",
-                "stars": 94,
+                "stars": 93,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -3617,7 +3617,7 @@
                 "open_issues": 0,
                 "owner": "RaghavK16",
                 "repo": "RaghavK16",
-                "stars": 83,
+                "stars": 82,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -3710,7 +3710,7 @@
                 "open_issues": 0,
                 "owner": "muskanrani",
                 "repo": "muskanrani",
-                "stars": 60,
+                "stars": 59,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -3764,27 +3764,6 @@
             },
             {
               "node_type": "item",
-              "title": "Okan Koçyiğit",
-              "description": "okankocyigit/okankocyigit",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "me",
-                "homepage": null,
-                "id": 278724174,
-                "language": null,
-                "license": null,
-                "last_commit": "2020-07-18T08:35:44Z",
-                "open_issues": 0,
-                "owner": "okankocyigit",
-                "repo": "okankocyigit",
-                "stars": 48,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T20:14:47.047Z"
-            },
-            {
-              "node_type": "item",
               "title": "Pranjal Bhardwaj",
               "description": "0xpranjal/0xpranjal",
               "children": [],
@@ -3815,6 +3794,27 @@
             },
             {
               "node_type": "item",
+              "title": "Okan Koçyiğit",
+              "description": "okankocyigit/okankocyigit",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "me",
+                "homepage": null,
+                "id": 278724174,
+                "language": null,
+                "license": null,
+                "last_commit": "2020-07-18T08:35:44Z",
+                "open_issues": 0,
+                "owner": "okankocyigit",
+                "repo": "okankocyigit",
+                "stars": 47,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T20:14:47.047Z"
+            },
+            {
+              "node_type": "item",
               "title": "nilfalse",
               "description": "nilfalse/.github",
               "children": [],
@@ -3829,7 +3829,7 @@
                 "open_issues": 0,
                 "owner": "nilfalse",
                 "repo": ".github",
-                "stars": 44,
+                "stars": 43,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -3850,7 +3850,7 @@
                 "open_issues": 0,
                 "owner": "KevCui",
                 "repo": "KevCui",
-                "stars": 43,
+                "stars": 42,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -3934,7 +3934,7 @@
                 "open_issues": 1,
                 "owner": "Shanu1515",
                 "repo": "Shanu1515",
-                "stars": 34,
+                "stars": 33,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -3955,7 +3955,7 @@
                 "open_issues": 0,
                 "owner": "dephraiim",
                 "repo": "dephraiim",
-                "stars": 28,
+                "stars": 27,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -3983,7 +3983,7 @@
                 "open_issues": 0,
                 "owner": "thewhiteh4t",
                 "repo": "thewhiteh4t",
-                "stars": 135,
+                "stars": 134,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -4004,7 +4004,7 @@
                 "open_issues": 1,
                 "owner": "afc163",
                 "repo": "afc163",
-                "stars": 91,
+                "stars": 90,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -4021,7 +4021,7 @@
                 "id": 282798243,
                 "language": "JavaScript",
                 "license": null,
-                "last_commit": "2026-12-01T12:43:05Z",
+                "last_commit": "2026-12-02T19:14:45Z",
                 "open_issues": 4,
                 "owner": "dailyrandomphoto",
                 "repo": "dailyrandomphoto",
@@ -4074,7 +4074,7 @@
                 "open_issues": 0,
                 "owner": "oussamabouchikhi",
                 "repo": "oussamabouchikhi",
-                "stars": 49,
+                "stars": 48,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -4119,7 +4119,7 @@
                 "id": 278383856,
                 "language": null,
                 "license": null,
-                "last_commit": "2026-12-01T12:17:23Z",
+                "last_commit": "2026-12-02T12:16:45Z",
                 "open_issues": 0,
                 "owner": "Coordinate-Cat",
                 "repo": "Coordinate-Cat",
@@ -4193,7 +4193,7 @@
                 "open_issues": 0,
                 "owner": "br3ndonland",
                 "repo": "br3ndonland",
-                "stars": 92,
+                "stars": 91,
                 "topics": [
                   "profile-readme"
                 ]
@@ -4216,7 +4216,7 @@
                 "open_issues": 0,
                 "owner": "samujjwaal",
                 "repo": "samujjwaal",
-                "stars": 89,
+                "stars": 88,
                 "topics": [
                   "github-profile-readme",
                   "markdown"
@@ -4240,7 +4240,7 @@
                 "open_issues": 1,
                 "owner": "alwinw",
                 "repo": "alwinw",
-                "stars": 82,
+                "stars": 81,
                 "topics": [
                   "profile",
                   "readme",
@@ -4266,7 +4266,7 @@
                 "open_issues": 0,
                 "owner": "Ileriayo",
                 "repo": "ileriayo",
-                "stars": 77,
+                "stars": 76,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -4287,7 +4287,7 @@
                 "open_issues": 0,
                 "owner": "Char-Al",
                 "repo": "char-al",
-                "stars": 73,
+                "stars": 72,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -4308,7 +4308,7 @@
                 "open_issues": 0,
                 "owner": "moshfiqrony",
                 "repo": "moshfiqrony",
-                "stars": 68,
+                "stars": 67,
                 "topics": [
                   "badges-markdown",
                   "github-readme-example",
@@ -4335,7 +4335,7 @@
                 "open_issues": 0,
                 "owner": "rafi0101",
                 "repo": "rafi0101",
-                "stars": 58,
+                "stars": 57,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -4415,7 +4415,7 @@
                 "open_issues": 1,
                 "owner": "dereknguyen269",
                 "repo": "dereknguyen269",
-                "stars": 85,
+                "stars": 84,
                 "topics": [
                   "hacktoberfest",
                   "readme-profile"
@@ -4439,7 +4439,7 @@
                 "open_issues": 0,
                 "owner": "vbriand",
                 "repo": "vbriand",
-                "stars": 84,
+                "stars": 82,
                 "topics": [
                   "github-profile-readme",
                   "profile",
@@ -4501,7 +4501,7 @@
                 "open_issues": 0,
                 "owner": "hussainweb",
                 "repo": "hussainweb",
-                "stars": 60,
+                "stars": 59,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:14:47.047Z"
@@ -4656,7 +4656,7 @@
             "open_issues": 296,
             "owner": "anuraghazra",
             "repo": "github-readme-stats",
-            "stars": 79844,
+            "stars": 79843,
             "topics": [
               "dynamic",
               "profile-readme",
@@ -4679,11 +4679,11 @@
             "id": 6720403,
             "language": "JavaScript",
             "license": "CC0-1.0",
-            "last_commit": "2026-12-01T15:59:10Z",
-            "open_issues": 1051,
+            "last_commit": "2026-12-03T06:59:20Z",
+            "open_issues": 1049,
             "owner": "simple-icons",
             "repo": "simple-icons",
-            "stars": 26313,
+            "stars": 26315,
             "topics": [
               "brand",
               "brand-assets",
@@ -4724,7 +4724,7 @@
             "open_issues": 408,
             "owner": "rahuldkjain",
             "repo": "github-profile-readme-generator",
-            "stars": 24493,
+            "stars": 24497,
             "topics": [
               "gatsby",
               "generator",
@@ -4753,7 +4753,7 @@
             "open_issues": 0,
             "owner": "Ileriayo",
             "repo": "markdown-badges",
-            "stars": 17237,
+            "stars": 17238,
             "topics": [
               "badges-markdown",
               "branding",
@@ -4782,7 +4782,7 @@
             "open_issues": 27,
             "owner": "DenverCoder1",
             "repo": "readme-typing-svg",
-            "stars": 9562,
+            "stars": 9565,
             "topics": [
               "animation",
               "dynamic",
@@ -4813,7 +4813,7 @@
             "open_issues": 78,
             "owner": "DenverCoder1",
             "repo": "github-readme-streak-stats",
-            "stars": 7217,
+            "stars": 7218,
             "topics": [
               "dynamic",
               "github",
@@ -4847,7 +4847,7 @@
             "open_issues": 35,
             "owner": "ryo-ma",
             "repo": "github-profile-trophy",
-            "stars": 6690,
+            "stars": 6691,
             "topics": [
               "deno",
               "github",
@@ -4909,7 +4909,7 @@
             "open_issues": 0,
             "owner": "gautamkrishnar",
             "repo": "blog-post-workflow",
-            "stars": 3458,
+            "stars": 3459,
             "topics": [
               "activity",
               "blog",
@@ -5066,7 +5066,7 @@
             "open_issues": 0,
             "owner": "arturssmirnovs",
             "repo": "github-profile-readme-generator",
-            "stars": 903,
+            "stars": 902,
             "topics": [
               "github",
               "github-readme",
@@ -5540,7 +5540,7 @@
             "id": 1173467302,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T00:03:19Z",
+            "last_commit": "2026-12-02T14:58:58Z",
             "open_issues": 5,
             "owner": "rowkavdev",
             "repo": "GitHub-profile-stats",
@@ -5655,7 +5655,7 @@
             "id": 1306297307,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-01T00:53:47Z",
+            "last_commit": "2026-12-02T10:00:17Z",
             "open_issues": 0,
             "owner": "dahan8473",
             "repo": "snake-and-commits",
@@ -5751,8 +5751,8 @@
             "id": 1183098098,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T05:50:21Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-03T02:45:40Z",
+            "open_issues": 4,
             "owner": "seuthootDev",
             "repo": "github-readme-insight-terminal-ascii",
             "stars": 22,
@@ -5786,7 +5786,7 @@
             "id": 1324327913,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T03:07:33Z",
+            "last_commit": "2026-12-03T07:52:28Z",
             "open_issues": 0,
             "owner": "knowprasad",
             "repo": "YourTomo",
@@ -5869,7 +5869,7 @@
             "id": 1309742988,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T14:02:33Z",
+            "last_commit": "2026-12-02T19:55:45Z",
             "open_issues": 0,
             "owner": "flycran",
             "repo": "github-gravity",
@@ -5960,7 +5960,7 @@
             "id": 1322542016,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T08:26:33Z",
+            "last_commit": "2026-12-03T02:33:47Z",
             "open_issues": 2,
             "owner": "seuthootDev",
             "repo": "github-readme-zodiac",
@@ -5995,7 +5995,7 @@
             "id": 1322637759,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T08:26:39Z",
+            "last_commit": "2026-12-03T02:38:49Z",
             "open_issues": 1,
             "owner": "seuthootDev",
             "repo": "github-readme-chinese-zodiac",
@@ -6030,7 +6030,7 @@
             "id": 1300045378,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-01T05:27:34Z",
+            "last_commit": "2026-12-02T12:50:12Z",
             "open_issues": 0,
             "owner": "starlash7",
             "repo": "github-candles",
@@ -6121,7 +6121,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T05:55:14.779Z",
+    "last_updated": "2026-12-03T10:22:49.041Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 A curated list of awesome GitHub Profile which updates in real time ",
@@ -6130,10 +6130,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-09-11T23:08:19Z",
-      "open_issues": 779,
+      "open_issues": 782,
       "owner": "abhisheknaiidu",
       "repo": "awesome-github-profile-readme",
-      "stars": 31709,
+      "stars": 31720,
       "topics": [
         "awesome",
         "awesome-list",
